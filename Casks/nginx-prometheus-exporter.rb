@@ -3,7 +3,7 @@ cask "nginx-prometheus-exporter" do
   name "nginx-prometheus-exporter"
   desc "NGINX Prometheus Exporter for NGINX and NGINX Plus"
   homepage "https://github.com/nginx/nginx-prometheus-exporter"
-  version "1.5.3"
+  version "1.5.4"
 
   livecheck do
     skip "Auto-generated on release."
@@ -17,22 +17,22 @@ cask "nginx-prometheus-exporter" do
   on_macos do
     on_intel do
       url "https://github.com/nginx/nginx-prometheus-exporter/releases/download/v#{version}/nginx-prometheus-exporter_#{version}_darwin_amd64.tar.gz"
-      sha256 "e84d2f7efcad135c137313751ce1fb3b3a6790b0cf7640dbf252b98aa9ef5321"
+      sha256 "ad6861868e84a7b3b13ebf31e1d3cd527bbe226d9cbb227d6f6a65216547d571"
     end
     on_arm do
       url "https://github.com/nginx/nginx-prometheus-exporter/releases/download/v#{version}/nginx-prometheus-exporter_#{version}_darwin_arm64.tar.gz"
-      sha256 "781106d36a7875f09454b7818b728760a5f122cb15d7dcda26139a546dfc6a3c"
+      sha256 "32410c9b526b444cfc96527a3c67658060c3b59a654b8c9fa66c5a5f92bddb0b"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/nginx/nginx-prometheus-exporter/releases/download/v#{version}/nginx-prometheus-exporter_#{version}_linux_amd64.tar.gz"
-      sha256 "3a0dd1ea6db57cd360544d0aed38df4adabcfeb31e931dc481d535c66f92641d"
+      sha256 "93a8b31804cc0c4984d261bfd763765f11bf1651a5c03d3e9b0328228dd4430c"
     end
     on_arm do
       url "https://github.com/nginx/nginx-prometheus-exporter/releases/download/v#{version}/nginx-prometheus-exporter_#{version}_linux_arm64.tar.gz"
-      sha256 "a0b1a5f5bba09483bd2e04c759c1a75fffe46ca72c0314ee2bb925d1742ff23b"
+      sha256 "9a4ca1d0d56ba10eb755916c5fe80bbce26f47912b3f4dfeb5f12016ba792d7c"
     end
   end
 
